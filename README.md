@@ -47,6 +47,7 @@ Aktuell suche ich eine Stelle im Bereich **Finance, Controlling oder Finance-Ber
 | Projekt | Kurzbeschreibung | Technologien |
 |---|---|---|
 | [Italienische Einwanderung & US-Counties](projekte/projekt-1/) | Seminararbeit: wirtschaftliche Effekte italienischer Einwanderung auf US-Counties 2009-2019 (Note 1,0) | R, Shift-Share-IV, Panelregression, ACS/Census |
+| [Personalkosten- & Rentabilitätsanalyse (Kuwait)](projekte/projekt-2/) | Excel-Modell: Vollkosten je Position vs. Vergütung durch den Auftraggeber, Gewinn, ROI und Break-even | Excel, Kostenrechnung, ROI, Break-even |
 | [DCF-Bewertung Heidelberg Materials AG](projekte/dcf-heidelberg-materials/) | Unternehmensbewertung per DCF (WACC & APV) inkl. Financial Due Diligence, Forecast und Peer-Group-Beta | Excel, CAPM, Svensson-Zinskurve, WACC, APV |
 
 ➡️ Alle Details im Ordner [`projekte/`](projekte/)
@@ -61,6 +62,7 @@ Meine strukturierte Vorbereitung auf Bewerbungsgespräche: [`vorstellungsgesprae
 - **LinkedIn:** [linkedin.com/in/al2002](https://www.linkedin.com/in/al2002)
 - **GitHub:** [github.com/lazzariantonio50-lang](https://github.com/lazzariantonio50-lang)
 - **Telephone** +49 15511916677
+- 🇬🇧 English version: [Portfolio](https://github.com/lazzariantonio50-lang/Portfolio)
 ---
 
 ## 📁 Aufbau dieses Repositorys
@@ -71,7 +73,7 @@ Meine strukturierte Vorbereitung auf Bewerbungsgespräche: [`vorstellungsgesprae
 │   ├── README.md                ← Übersicht aller Projekte
 │   ├── _vorlage/README.md       ← Vorlage für neue Projekte
 │   ├── projekt-1/               ← Seminararbeit Einwanderung & US-Counties
-│   ├── projekt-2/               ← Masterarbeit Green-Building-Innovation
+│   ├── projekt-2/               ← Personalkosten- & Rentabilitätsanalyse (Excel-Modell)
 │   └── dcf-heidelberg-materials/ ← DCF-Unternehmensbewertung (Excel-Modell)
 └── vorstellungsgespraech/
     ├── README.md                ← Ablauf & Checkliste
