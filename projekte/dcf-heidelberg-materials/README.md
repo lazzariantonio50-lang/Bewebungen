@@ -1,13 +1,12 @@
 # DCF-Unternehmensbewertung: Heidelberg Materials AG
 
 > Bewertung der Heidelberg Materials AG (Ticker HEI, ISIN DE0006047004) mit der Discounted-Cash-Flow-Methode zum Bewertungsstichtag 31.12.2024, inklusive Financial Due Diligence, Forecast und Kapitalkostenherleitung.
+**Modell:** [`DCF.xlsx`](DCF.xlsx)
 
-📎 **Modell:** [`DCF.xlsx`](DCF.xlsx)
-
-## 🎯 Ziel
+## Ziel
 Ermittlung des fundamentalen Unternehmenswerts und Werts je Aktie von Heidelberg Materials und Vergleich mit dem Börsenkurs zum 30.12.2024.
 
-## ⚙️ Vorgehen
+## Vorgehen
 1. **Financial Due Diligence:** Vertikal- und Horizontalanalyse von GuV und Bilanz (2021-2024) sowie Analyse des Net Working Capital und des Cash Conversion Cycle
 2. **Forecast in drei Phasen:**
    - kurzfristig (2025-2027): Umsatzwachstum je Segment über einen gewichteten Mittelwert der historischen Entwicklung, mit konservativem, realistischem und aggressivem Szenario
@@ -19,7 +18,7 @@ Ermittlung des fundamentalen Unternehmenswerts und Werts je Aktie von Heidelberg
    - Fremdkapitalkosten aus Marktwerten der Anleihen
 4. **Bewertung:** DCF nach WACC-Ansatz sowie APV-Ansatz als Vergleich
 
-## 📊 Ergebnisse (Basisfall)
+## Ergebnisse (Basisfall)
 
 | Kennzahl | Wert |
 |---|---|
@@ -32,13 +31,13 @@ Ermittlung des fundamentalen Unternehmenswerts und Werts je Aktie von Heidelberg
 
 Das Modell kommt damit auf einen deutlich niedrigeren Wert als der Markt zum Stichtag. Ein wesentlicher Treiber ist die vergleichsweise hohe Kapitalkostenannahme (Beta ca. 1,4, Marktrisikoprämie ca. 9 %).
 
-## 🛠️ Methoden & Tools
+## Methoden & Tools
 - Excel (Finanzmodell mit Szenarien)
 - DCF (WACC und APV), CAPM, Peer-Group-Beta (Unlevering/Relevering)
 - Nelson-Siegel-Svensson-Modell für den risikolosen Zins
 - Datenquellen: Geschäftsbericht 2024, S&P Capital IQ, Deutsche Bundesbank, Yahoo Finance
 
-## 📚 Was ich gelernt habe
+##Was ich gelernt habe
 - Ein vollständiges Bewertungsmodell von der Due Diligence bis zum Wert je Aktie aufbauen
 - Annahmen (Wachstum, Beta, Kapitalstruktur) begründen und ihre Wirkung auf das Ergebnis einschätzen
 - Unterschiede zwischen WACC- und APV-Ansatz in der Praxis
