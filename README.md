@@ -1,7 +1,7 @@
-# Antonio Lazzari – Portfolio
+# Portfolio Antonio Lazzari
 
 > **Masterstudent Management and Economics (Finance and Strategy) · Universität Tübingen**
-> Strukturiert, datenbasiert und international erfahren – hier zeige ich meine Projekte und meinen Werdegang.
+> Strukturiert, datenbasiert und international erfahren. Hier zeige ich meine Projekte und meinen Werdegang.
 
 ---
 
@@ -16,9 +16,9 @@ Aktuell suche ich eine Stelle im Bereich **Finance, Controlling oder SAP-S/4HANA
 
 | Zeitraum | Position | Unternehmen |
 |---|---|---|
-| 01/2026 – heute | Studentische Hilfskraft, Lehrstuhl für Personal und Organisation (Teilzeit) | Eberhard Karls Universität Tübingen |
-| 08/2024 – 01/2025 | Project Cost Controller (Praktikum, Vollzeit) | Dietsmann Technologies, Al-Zour-Raffinerie, Kuwait |
-| 01/2022 – 08/2024 | Fliesenleger (Teilzeit, studienbegleitend) | Italsten Montage AB, Schweden |
+| 01/2026 - heute | Studentische Hilfskraft, Lehrstuhl für Personal und Organisation (Teilzeit) | Eberhard Karls Universität Tübingen |
+| 08/2024 - 01/2025 | Project Cost Controller (Praktikum, Vollzeit) | Dietsmann Technologies, Al-Zour-Raffinerie, Kuwait |
+| 01/2022 - 08/2024 | Fliesenleger (Teilzeit, studienbegleitend) | Italsten Montage AB, Schweden |
 
 **Highlights aus dem Controlling (Kuwait):**
 - Controlling-Unterstützung für ein Teilbudget von ca. 30.000 € pro Monat (Sulphur Operation)
@@ -30,8 +30,8 @@ Aktuell suche ich eine Stelle im Bereich **Finance, Controlling oder SAP-S/4HANA
 
 | Zeitraum | Abschluss | Hochschule |
 |---|---|---|
-| 10/2025 – 08/2027 (voraussichtlich) | M.Sc. Management and Economics – Finance and Strategy | Eberhard Karls Universität Tübingen |
-| 08/2022 – 06/2025 | B.Sc. Business and Economics – International Business (GPA 3,4 ≙ ECTS B) | Lund University, Schweden |
+| 10/2025 - 08/2027 (voraussichtlich) | M.Sc. Management and Economics, Finance and Strategy | Eberhard Karls Universität Tübingen |
+| 08/2022 - 06/2025 | B.Sc. Business and Economics, International Business (GPA 3,4 ≙ ECTS B) | Lund University, Schweden |
 
 ## 🛠️ Kenntnisse
 
@@ -47,7 +47,7 @@ Aktuell suche ich eine Stelle im Bereich **Finance, Controlling oder SAP-S/4HANA
 
 | Projekt | Kurzbeschreibung | Technologien |
 |---|---|---|
-| [Italienische Einwanderung & US-Counties](projekte/projekt-1/) | Seminararbeit: wirtschaftliche Effekte italienischer Einwanderung auf US-Counties 2009–2019 (Note 1,0) | Stata, Shift-Share-IV, Panelregression, ACS/Census |
+| [Italienische Einwanderung & US-Counties](projekte/projekt-1/) | Seminararbeit: wirtschaftliche Effekte italienischer Einwanderung auf US-Counties 2009-2019 (Note 1,0) | Stata, Shift-Share-IV, Panelregression, ACS/Census |
 | [Umweltpolitik & Green-Building-Innovation](projekte/projekt-2/) | Masterarbeit (in Bearbeitung): Cross-Country-Panelanalyse | Panel-Ökonometrie, OECD, PATSTAT |
 | [DCF-Bewertung Heidelberg Materials AG](projekte/dcf-heidelberg-materials/) | Unternehmensbewertung per DCF (WACC & APV) inkl. Financial Due Diligence, Forecast und Peer-Group-Beta | Excel, CAPM, Svensson-Zinskurve, WACC, APV |
 
