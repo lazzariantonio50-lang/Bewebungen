@@ -13,7 +13,7 @@ Untersuchung, welche wirtschaftlichen Effekte italienische Einwanderung auf US-C
 ## Methoden & Tools
 - Ökonometrie: Instrumentvariablen, Panelregression, Fixed Effects
 - Daten: American Community Survey (ACS), US Census
-- Software: Stata
+- Software: R
 
 ## Was ich gelernt habe
 - Kausale Fragestellungen mit Beobachtungsdaten sauber identifizieren
