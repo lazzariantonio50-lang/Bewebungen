@@ -1,9 +1,9 @@
-# Wirtschaftliche Effekte italienischer Einwanderung auf US-Counties (2009–2019)
+# Wirtschaftliche Effekte italienischer Einwanderung auf US-Counties (2009-2019)
 
-> Seminararbeit im Master Management and Economics, Universität Tübingen – Seminar „Topics in International Economic History I: Finance, Geoeconomics and Economic Development in the Long-Term Perspective“. **Note: 1,0**
+> Seminararbeit im Master Management and Economics, Universität Tübingen, Seminar „Topics in International Economic History I: Finance, Geoeconomics and Economic Development in the Long-Term Perspective“. **Note: 1,0**
 
 ## 🎯 Ziel
-Untersuchung, welche wirtschaftlichen Effekte italienische Einwanderung auf US-Counties im Zeitraum 2009–2019 hatte.
+Untersuchung, welche wirtschaftlichen Effekte italienische Einwanderung auf US-Counties im Zeitraum 2009-2019 hatte.
 
 ## ⚙️ Vorgehen
 - Aufbau eines Panel-Datensatzes auf County-Ebene aus ACS-/Census-Daten
