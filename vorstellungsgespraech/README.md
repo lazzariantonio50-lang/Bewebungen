@@ -3,16 +3,16 @@
 Strukturierte Vorbereitung, damit ich in jedem Gespräch sicher und überzeugend auftrete.
 
 ## Inhalt
-- [Selbstpräsentation](selbstpraesentation.md) – „Erzählen Sie etwas über sich“ (2 Minuten)
-- [Häufige Fragen](haeufige-fragen.md) – mit Antworten nach der STAR-Methode
-- [Fragen an den Arbeitgeber](fragen-an-arbeitgeber.md) – eigene Rückfragen
+- [Selbstpräsentation](selbstpraesentation.md): „Erzählen Sie etwas über sich“ (2 Minuten)
+- [Häufige Fragen](haeufige-fragen.md): mit Antworten nach der STAR-Methode
+- [Fragen an den Arbeitgeber](fragen-an-arbeitgeber.md): eigene Rückfragen
 
 ## Typischer Ablauf eines Gesprächs
 1. **Begrüßung & Smalltalk** (ca. 5 Min.)
-2. **Vorstellung des Unternehmens** (ca. 5–10 Min.)
-3. **Selbstpräsentation** (ca. 2–5 Min.)
-4. **Fragen zu Lebenslauf, Fachwissen & Situationen** (ca. 15–25 Min.)
-5. **Eigene Fragen** (ca. 5–10 Min.)
+2. **Vorstellung des Unternehmens** (ca. 5-10 Min.)
+3. **Selbstpräsentation** (ca. 2-5 Min.)
+4. **Fragen zu Lebenslauf, Fachwissen & Situationen** (ca. 15-25 Min.)
+5. **Eigene Fragen** (ca. 5-10 Min.)
 6. **Abschluss & nächste Schritte**
 
 ## ✅ Checkliste
