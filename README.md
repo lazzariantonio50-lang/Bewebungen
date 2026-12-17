@@ -42,7 +42,7 @@ Aktuell suche ich eine Stelle im Bereich **Finance, Controlling oder Finance-Ber
 | Daten & Statistik | Stata, SPSS (gut); Python, SQL, R (Grundkenntnisse); OECD- und PATSTAT-Datenbanken; KI-Tools für Coding und Datenanalyse |
 | Sprachen (gesprochen) | Italienisch (Muttersprache), Englisch (verhandlungssicher, IELTS Academic 8.0), Deutsch (C1) |
 | Soziale Kompetenzen | Teamorientiert, offen für Veränderungen, schätze konstruktives Feedback |
-## 📂 Projekte
+## Projekte
 
 | Projekt | Kurzbeschreibung | Technologien |
 |---|---|---|
@@ -51,7 +51,7 @@ Aktuell suche ich eine Stelle im Bereich **Finance, Controlling oder Finance-Ber
 | [Data-Driven Denim: Textanalyse von 10-K-Berichten](projekte/projekt-3/) | Gruppenarbeit: Tonalität und Unsicherheit in 10-K-Berichten (Levi Strauss, Columbia, Oxford) vs. Zalando, Frühwarnsignale und Memo an den CFO | Python, pandas, SEC EDGAR/XBRL, Loughran-McDonald |
 | [DCF-Bewertung Heidelberg Materials AG](projekte/dcf-heidelberg-materials/) | Unternehmensbewertung per DCF (WACC & APV) inkl. Financial Due Diligence, Forecast und Peer-Group-Beta | Excel, CAPM, Svensson-Zinskurve, WACC, APV |
 
-➡️ Alle Details im Ordner [`projekte/`](projekte/)
+Alle Details im Ordner [`projekte/`](projekte/)
 
 ## Vorbereitung Vorstellungsgespräch
 
@@ -66,7 +66,7 @@ Meine strukturierte Vorbereitung auf Bewerbungsgespräche: [`vorstellungsgesprae
 - 🇬🇧 English version: [Portfolio](https://github.com/lazzariantonio50-lang/Portfolio)
 ---
 
-## 📁 Aufbau dieses Repositorys
+## Aufbau dieses Repositorys
 
 ```
 ├── README.md                    ← diese Seite (Profil & Übersicht)
