@@ -48,6 +48,7 @@ Aktuell suche ich eine Stelle im Bereich **Finance, Controlling oder Finance-Ber
 |---|---|---|
 | [Italienische Einwanderung & US-Counties](projekte/projekt-1/) | Seminararbeit: wirtschaftliche Effekte italienischer Einwanderung auf US-Counties 2009-2019 (Note 1,0) | R, Shift-Share-IV, Panelregression, ACS/Census |
 | [Personalkosten- & Rentabilitätsanalyse (Kuwait)](projekte/projekt-2/) | Excel-Modell: Vollkosten je Position vs. Vergütung durch den Auftraggeber, Gewinn, ROI und Break-even | Excel, Kostenrechnung, ROI, Break-even |
+| [Data-Driven Denim: Textanalyse von 10-K-Berichten](projekte/projekt-3/) | Gruppenarbeit: Tonalität und Unsicherheit in 10-K-Berichten (Levi Strauss, Columbia, Oxford) vs. Zalando, Frühwarnsignale und Memo an den CFO | Python, pandas, SEC EDGAR/XBRL, Loughran-McDonald |
 | [DCF-Bewertung Heidelberg Materials AG](projekte/dcf-heidelberg-materials/) | Unternehmensbewertung per DCF (WACC & APV) inkl. Financial Due Diligence, Forecast und Peer-Group-Beta | Excel, CAPM, Svensson-Zinskurve, WACC, APV |
 
 ➡️ Alle Details im Ordner [`projekte/`](projekte/)
@@ -74,6 +75,7 @@ Meine strukturierte Vorbereitung auf Bewerbungsgespräche: [`vorstellungsgesprae
 │   ├── _vorlage/README.md       ← Vorlage für neue Projekte
 │   ├── projekt-1/               ← Seminararbeit Einwanderung & US-Counties
 │   ├── projekt-2/               ← Personalkosten- & Rentabilitätsanalyse (Excel-Modell)
+│   ├── projekt-3/               ← Textanalyse von 10-K-Berichten (Python-Notebook)
 │   └── dcf-heidelberg-materials/ ← DCF-Unternehmensbewertung (Excel-Modell)
 └── vorstellungsgespraech/
     ├── README.md                ← Ablauf & Checkliste
