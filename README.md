@@ -60,7 +60,7 @@ Meine strukturierte Vorbereitung auf Bewerbungsgespräche: [`vorstellungsgesprae
 - **E-Mail:** [lazzariantonio50@gmail.com](mailto:lazzariantonio50@gmail.com)
 - **LinkedIn:** [linkedin.com/in/al2002](https://www.linkedin.com/in/al2002)
 - **GitHub:** [github.com/lazzariantonio50-lang](https://github.com/lazzariantonio50-lang)
-- **Telephone** [+49 15511916677]
+- **Telephone** +49 15511916677
 ---
 
 ## 📁 Aufbau dieses Repositorys
