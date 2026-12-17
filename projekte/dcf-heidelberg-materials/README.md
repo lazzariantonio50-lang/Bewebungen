@@ -8,11 +8,11 @@
 Ermittlung des fundamentalen Unternehmenswerts und Werts je Aktie von Heidelberg Materials und Vergleich mit dem Börsenkurs zum 30.12.2024.
 
 ## ⚙️ Vorgehen
-1. **Financial Due Diligence:** Vertikal- und Horizontalanalyse von GuV und Bilanz (2021–2024) sowie Analyse des Net Working Capital und des Cash Conversion Cycle
+1. **Financial Due Diligence:** Vertikal- und Horizontalanalyse von GuV und Bilanz (2021-2024) sowie Analyse des Net Working Capital und des Cash Conversion Cycle
 2. **Forecast in drei Phasen:**
-   - kurzfristig (2025–2027): Umsatzwachstum je Segment über einen gewichteten Mittelwert der historischen Entwicklung, mit konservativem, realistischem und aggressivem Szenario
-   - mittelfristig (2028–2032): BIP-Prognosen der relevanten Märkte als Proxy, gewichtet nach Umsatzanteilen der Regionen
-   - Terminal Value: Wachstumsrate aus der Umsatz-CAGR 2021–2032 (ca. 2,8 %)
+   - kurzfristig (2025-2027): Umsatzwachstum je Segment über einen gewichteten Mittelwert der historischen Entwicklung, mit konservativem, realistischem und aggressivem Szenario
+   - mittelfristig (2028-2032): BIP-Prognosen der relevanten Märkte als Proxy, gewichtet nach Umsatzanteilen der Regionen
+   - Terminal Value: Wachstumsrate aus der Umsatz-CAGR 2021-2032 (ca. 2,8 %)
 3. **Kapitalkosten:**
    - risikoloser Zins über die Svensson-Zinsstrukturkurve (Daten der Deutschen Bundesbank)
    - Beta per Regression gegen den DAX (CAPM) und alternativ über eine Peer Group (Holcim, CRH, Saint-Gobain)
