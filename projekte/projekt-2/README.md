@@ -18,4 +18,4 @@ Untersuchung, wie die Strenge der Umweltpolitik eines Landes mit Innovationen im
 - Eigenständige Planung und Durchführung eines größeren Forschungsprojekts
 
 ## 🔮 Status
-🚧 In Bearbeitung – Abschluss voraussichtlich 2027
+🚧 In Bearbeitung, Abschluss voraussichtlich 2027
