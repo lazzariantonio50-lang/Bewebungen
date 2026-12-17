@@ -1,6 +1,6 @@
 # 🙋 Meine Fragen an den Arbeitgeber
 
-Eigene Fragen zeigen Interesse – 3 bis 5 auswählen.
+Eigene Fragen zeigen Interesse. 3 bis 5 auswählen.
 
 ## Zur Stelle
 - Wie sieht ein typischer Arbeitstag in dieser Position aus?
