@@ -1,15 +1,21 @@
-# [Projekt 2 – Name]
+# Environmental Policy Stringency and Green-Building Innovation
 
-> [Ein Satz: Was macht das Projekt?]
+> Masterarbeit (in Bearbeitung, Arbeitstitel) im M.Sc. Management and Economics, Universität Tübingen: eine länderübergreifende Panelanalyse.
 
 ## 🎯 Ziel
-[...]
+Untersuchung, wie die Strenge der Umweltpolitik eines Landes mit Innovationen im Bereich Green Building zusammenhängt.
 
-## ⚙️ Funktionen
-- [...]
+## ⚙️ Vorgehen
+- Cross-Country-Panelanalyse über mehrere Länder und Jahre
+- Messung der Umweltpolitik und der Innovationstätigkeit mit Daten aus Forschungsdatenbanken
 
-## 🛠️ Technologien
-- [...]
+## 🛠️ Methoden & Tools
+- Panel-Ökonometrie
+- Datenquellen: OECD, PATSTAT
 
-## 📚 Was ich gelernt habe
-- [...]
+## 📚 Was ich dabei lerne
+- Arbeit mit internationalen Patent- und Politikdaten
+- Eigenständige Planung und Durchführung eines größeren Forschungsprojekts
+
+## 🔮 Status
+🚧 In Bearbeitung – Abschluss voraussichtlich 2027
