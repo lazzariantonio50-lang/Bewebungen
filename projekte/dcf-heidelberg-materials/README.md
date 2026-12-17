@@ -1,6 +1,6 @@
 # DCF-Unternehmensbewertung: Heidelberg Materials AG
 
-> Bewertung der Heidelberg Materials AG (Ticker HEI, ISIN DE0006047004) mit der Discounted-Cash-Flow-Methode zum Bewertungsstichtag 31.12.2024, inklusive Financial Due Diligence, Forecast und Kapitalkostenherleitung.
+> Bewertung der Heidelberg Materials AG (Ticker HEI, ISIN DE0006047004) mit der Discounted-Cash-Flow-Methode zum Bewertungsstichtag 31.12.2024, inklusive Financial Due Diligence, Forecast und Kapitalkostenherleitung. Note 1.7
 **Modell:** [`DCF.xlsx`](DCF.xlsx)
 
 ## Ziel
