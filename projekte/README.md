@@ -5,8 +5,9 @@ Hier findest du eine Auswahl meiner Projekte. Jedes Projekt hat einen eigenen Or
 | # | Projekt | Beschreibung | Methoden / Tools | Status |
 |---|---|---|---|---|
 | 1 | [Italienische Einwanderung & US-Counties](projekt-1/) | Seminararbeit: wirtschaftliche Effekte italienischer Einwanderung auf US-Counties 2009-2019 | Stata, Shift-Share-IV, Panelregression mit Fixed Effects, ACS/Census | ✅ fertig (Note 1,0) |
-| 2 | [Umweltpolitik & Green-Building-Innovation](projekt-2/) | Masterarbeit: Environmental Policy Stringency and Green-Building Innovation (Cross-Country-Panelanalyse) | Panel-Ökonometrie, OECD, PATSTAT | 🚧 in Arbeit |
-| 3 | [DCF-Bewertung Heidelberg Materials AG](dcf-heidelberg-materials/) | Unternehmensbewertung per DCF (WACC & APV) zum 31.12.2024 | Excel, CAPM, Peer-Group-Beta, Svensson-Zinskurve | ✅ fertig |
+| 2 | [Personalkosten- & Rentabilitätsanalyse (Kuwait)](projekt-2/) | Vollkosten je Position vs. Vergütung durch den Auftraggeber, inkl. Gewinn, ROI und Break-even (Praktikum Project Cost Controller) | Excel, Kostenrechnung, ROI, Break-even | ✅ fertig |
+| 3 | Umweltpolitik & Green-Building-Innovation | Masterarbeit: Environmental Policy Stringency and Green-Building Innovation (Cross-Country-Panelanalyse) | Panel-Ökonometrie, OECD, PATSTAT | 🚧 in Arbeit |
+| 4 | [DCF-Bewertung Heidelberg Materials AG](dcf-heidelberg-materials/) | Unternehmensbewertung per DCF (WACC & APV) zum 31.12.2024 | Excel, CAPM, Peer-Group-Beta, Svensson-Zinskurve | ✅ fertig |
 
 ## Neues Projekt hinzufügen
 
