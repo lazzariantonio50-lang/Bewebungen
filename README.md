@@ -12,7 +12,7 @@ Als Project Cost Controller in einem internationalen Raffinerieprojekt in Kuwait
 Durch Stationen in Italien, Schweden, Kuwait und Deutschland bin ich die Arbeit in internationalen Teams gewohnt.
 Aktuell suche ich eine Stelle im Bereich **Finance, Controlling oder Finance-Beratung**.
 
-## 📄 Lebenslauf
+## Lebenslauf
 
 Mein aktueller Lebenslauf: [PDF](lebenslauf-deutsch/Lebenslauf_Antonio_Lazzari_DE.pdf)
 
@@ -43,7 +43,7 @@ Mein aktueller Lebenslauf: [PDF](lebenslauf-deutsch/Lebenslauf_Antonio_Lazzari_D
 |---|---|
 | Finance & Controlling | Kostenrechnung, Budgetierung, Soll-Ist-Vergleich, Reporting, IFRS, Corporate Finance |
 | Office | Excel (sehr gut; Datenanalyse und Reporting), PowerPoint, Word |
-| Daten & Statistik | Stata, SPSS (gut); Python, SQL, R (Grundkenntnisse); OECD- und PATSTAT-Datenbanken; KI-Tools für Coding und Datenanalyse |
+| Daten & Statistik | Stata, SPSS, PowerBI (gut); Python, SQL, R (Grundkenntnisse); OECD- und PATSTAT-Datenbanken; KI-Tools für Coding und Datenanalyse |
 | Sprachen (gesprochen) | Italienisch (Muttersprache), Englisch (verhandlungssicher, IELTS Academic 8.0), Deutsch (C1) |
 | Soziale Kompetenzen | Teamorientiert, offen für Veränderungen, schätze konstruktives Feedback |
 ## Projekte
