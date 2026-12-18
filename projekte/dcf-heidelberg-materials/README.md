@@ -37,7 +37,7 @@ Das Modell kommt damit auf einen deutlich niedrigeren Wert als der Markt zum Sti
 - Nelson-Siegel-Svensson-Modell für den risikolosen Zins
 - Datenquellen: Geschäftsbericht 2024, S&P Capital IQ, Deutsche Bundesbank, Yahoo Finance
 
-##Was ich gelernt habe
+## Was ich gelernt habe
 - Ein vollständiges Bewertungsmodell von der Due Diligence bis zum Wert je Aktie aufbauen
 - Annahmen (Wachstum, Beta, Kapitalstruktur) begründen und ihre Wirkung auf das Ergebnis einschätzen
 - Unterschiede zwischen WACC- und APV-Ansatz in der Praxis
