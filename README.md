@@ -12,6 +12,10 @@ Als Project Cost Controller in einem internationalen Raffinerieprojekt in Kuwait
 Durch Stationen in Italien, Schweden, Kuwait und Deutschland bin ich die Arbeit in internationalen Teams gewohnt.
 Aktuell suche ich eine Stelle im Bereich **Finance, Controlling oder Finance-Beratung**.
 
+## 📄 Lebenslauf
+
+Mein aktueller Lebenslauf: [PDF](lebenslauf-deutsch/Lebenslauf_Antonio_Lazzari_DE.pdf)
+
 ## Berufserfahrung
 
 | Zeitraum | Position | Unternehmen |
@@ -70,6 +74,7 @@ Meine strukturierte Vorbereitung auf Bewerbungsgespräche: [`vorstellungsgesprae
 
 ```
 ├── README.md                    ← diese Seite (Profil & Übersicht)
+├── lebenslauf-deutsch/          ← aktueller Lebenslauf auf Deutsch (PDF)
 ├── projekte/
 │   ├── README.md                ← Übersicht aller Projekte
 │   ├── _vorlage/README.md       ← Vorlage für neue Projekte
