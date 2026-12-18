@@ -1,6 +1,6 @@
 # Projekte
 
-Hier findest du eine Auswahl meiner Projekte. Jedes Projekt hat einen eigenen Ordner mit Beschreibung, eingesetzten Methoden und dem, was ich dabei gelernt habe.
+Hier finden Sie eine Auswahl meiner Projekte. Jedes Projekt hat einen eigenen Ordner mit Beschreibung, eingesetzten Methoden und dem, was ich dabei gelernt habe.
 
 | # | Projekt | Beschreibung | Methoden / Tools | Status |
 |---|---|---|---|---|
