@@ -3,6 +3,9 @@
 > Interaktiver Finanzbericht zur Heidelberg Materials AG auf Basis der Geschäftsberichte 2021-2025: GuV, Bilanz, Vorräte, Investitionen und Szenarien, aufgebaut als Power-BI-Projekt (PBIP) mit eigenem Datenmodell und rund 100 DAX-Kennzahlen. Ergänzt die [DCF-Bewertung](../dcf-heidelberg-materials/).
 **Projekt:** [`PowerBI_HeidelbergMaterials_GJ2025_DE.zip`](PowerBI_HeidelbergMaterials_GJ2025_DE.zip)
 
+![Überblicksseite des Dashboards (GJ 2025)](dashboard_ueberblick_DE.png)
+*Überblicksseite: KPI-Karten, Fünfjahrestrends und Konzerngebiete für das GJ 2025*
+
 ## Ziel
 Die Entwicklung von Heidelberg Materials über fünf Jahre so aufbereiten, wie es ein Controlling-Reporting für das Management tun würde: Kennzahlen auf einen Blick, Abweichungen zum Vorjahr erklären und die Wirkung von Preis-, Mengen- und Kostenänderungen auf das Ergebnis simulieren.
 
@@ -19,12 +22,14 @@ Fünf Berichtsseiten:
 - Datenmodell mit Faktentabelle, Positionen, Konzerngebieten und Jahrestabellen
 - DAX (Vorjahreswerte, Abweichungen, Kennzahlen, What-if-Parameter, Brückenschritte)
 - Eigenes Farbschema (Theme-JSON)
-- Datenquelle: Geschäftsberichte der Heidelberg Materials AG 2021-2025 (aufbereitet als CSV)
+- Datenquelle: Geschäftsberichte der Heidelberg Materials AG 2021-2025 (aufbereitet als CSV und im Modell eingebettet)
 
 ## Öffnen
 1. `PowerBI_HeidelbergMaterials_GJ2025_DE.zip` herunterladen und entpacken
 2. `HeidelbergMaterials_GJ2025_DE.pbip` in Power BI Desktop öffnen
-3. In Power Query den Parameter `DataFolder` auf den entpackten Ordner `Data/` setzen und aktualisieren
+3. Auf **Aktualisieren** klicken (oder auf „Jetzt aktualisieren“ in der gelben Leiste). Die Daten sind im Modell selbst gespeichert, daher müssen Sie keinen Dateipfad anpassen
+
+Der Ordner `Data/` enthält dieselben Zahlen zusätzlich als CSV-Dateien.
 
 ## Was ich gelernt habe
 - Ein sauberes Datenmodell für Finanzdaten aufbauen (Positionen, Segmente, Jahre)
