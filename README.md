@@ -50,10 +50,11 @@ Mein aktueller Lebenslauf: [PDF](lebenslauf-deutsch/Lebenslauf_Antonio_Lazzari_D
 
 | Projekt | Kurzbeschreibung | Technologien |
 |---|---|---|
-| [Italienische Einwanderung & US-Counties](projekte/projekt-1/) | Seminararbeit: wirtschaftliche Effekte italienischer Einwanderung auf US-Counties 2009-2019 (Note 1,0) | R, Shift-Share-IV, Panelregression, ACS/Census |
-| [Personalkosten- & Rentabilitätsanalyse (Kuwait)](projekte/projekt-2/) | Excel-Modell: Vollkosten je Position vs. Vergütung durch den Auftraggeber, Gewinn, ROI und Break-even | Excel, Kostenrechnung, ROI, Break-even |
-| [Data-Driven Denim: Textanalyse von 10-K-Berichten](projekte/projekt-3/) | Gruppenarbeit: Tonalität und Unsicherheit in 10-K-Berichten (Levi Strauss, Columbia, Oxford) vs. Zalando, Frühwarnsignale und Memo an den CFO | Python, pandas, SEC EDGAR/XBRL, Loughran-McDonald |
+| [Italienische Einwanderung & US-Counties](projekte/Analyse-italienische-Einwanderung/) | Seminararbeit: wirtschaftliche Effekte italienischer Einwanderung auf US-Counties 2009-2019 (Note 1,0) | R, Shift-Share-IV, Panelregression, ACS/Census |
+| [Personalkosten- & Rentabilitätsanalyse (Kuwait)](projekte/Kostenanalyse-Kuwait/) | Excel-Modell: Vollkosten je Position vs. Vergütung durch den Auftraggeber, Gewinn, ROI und Break-even | Excel, Kostenrechnung, ROI, Break-even |
+| [Umsatzprognose mit Python: Levi Strauss & Co.](projekte/Umsatzprognose-mit-Python/) | Gruppenarbeit: Regressionsprognose des monatlichen Bruttoumsatzes (R² 0,96, MAPE 4,1 %), Out-of-Sample-Test, Prognose 2022 und Empfehlungen an den CFO | Python, pandas, NumPy, OLS-Regression, MAPE |
 | [DCF-Bewertung Heidelberg Materials AG](projekte/dcf-heidelberg-materials/) | Unternehmensbewertung per DCF (WACC & APV) inkl. Financial Due Diligence, Forecast und Peer-Group-Beta | Excel, CAPM, Svensson-Zinskurve, WACC, APV |
+| [Power-BI-Dashboard Heidelberg Materials](projekte/PowerBI-Dashboard-Heidelberg-Materials/) | Interaktiver Finanzbericht GJ 2021-2025 mit GuV-Brücke, Bilanz, Investitionen und Sensitivitätsanalyse | Power BI, DAX, Datenmodellierung |
 
 Alle Details im Ordner [`projekte/`](projekte/)
 
@@ -67,7 +68,7 @@ Meine strukturierte Vorbereitung auf Bewerbungsgespräche: [`vorstellungsgesprae
 - **LinkedIn:** [linkedin.com/in/al2002](https://www.linkedin.com/in/al2002)
 - **GitHub:** [github.com/lazzariantonio50-lang](https://github.com/lazzariantonio50-lang)
 - **Telephone** +49 15511916677
-- 🇬🇧 English version: [Portfolio](https://github.com/lazzariantonio50-lang/Portfolio)
+- 🇬🇧 English version: [Portfolio](https://github.com/Antonio-Lazzari-Portfolio/Portfolio)
 ---
 
 ## Aufbau dieses Repositorys
@@ -77,11 +78,11 @@ Meine strukturierte Vorbereitung auf Bewerbungsgespräche: [`vorstellungsgesprae
 ├── lebenslauf-deutsch/          ← aktueller Lebenslauf auf Deutsch (PDF)
 ├── projekte/
 │   ├── README.md                ← Übersicht aller Projekte
-│   ├── _vorlage/README.md       ← Vorlage für neue Projekte
-│   ├── projekt-1/               ← Seminararbeit Einwanderung & US-Counties
-│   ├── projekt-2/               ← Personalkosten- & Rentabilitätsanalyse (Excel-Modell)
-│   ├── projekt-3/               ← Textanalyse von 10-K-Berichten (Python-Notebook)
-│   └── dcf-heidelberg-materials/ ← DCF-Unternehmensbewertung (Excel-Modell)
+│   ├── Analyse-italienische-Einwanderung/      ← Seminararbeit Einwanderung & US-Counties
+│   ├── Kostenanalyse-Kuwait/                   ← Personalkosten- & Rentabilitätsanalyse (Excel-Modell)
+│   ├── Umsatzprognose-mit-Python/              ← Umsatzprognose Levi Strauss (Python-Notebook)
+│   ├── dcf-heidelberg-materials/               ← DCF-Unternehmensbewertung (Excel-Modell)
+│   └── PowerBI-Dashboard-Heidelberg-Materials/ ← Power-BI-Dashboard Heidelberg Materials
 └── vorstellungsgespraech/
     ├── README.md                ← Ablauf & Checkliste
     ├── selbstpraesentation.md   ← "Erzählen Sie etwas über sich"

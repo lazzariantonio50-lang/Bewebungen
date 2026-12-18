@@ -4,9 +4,8 @@ Hier finden Sie eine Auswahl meiner Projekte. Jedes Projekt hat einen eigenen Or
 
 | # | Projekt | Beschreibung | Methoden / Tools | Status |
 |---|---|---|---|---|
-| 1 | [Italienische Einwanderung & US-Counties](projekt-1/) | Seminararbeit: wirtschaftliche Effekte italienischer Einwanderung auf US-Counties 2009-2019 | Stata, Shift-Share-IV, Panelregression mit Fixed Effects, ACS/Census |  Note 1,0 |
-| 2 | [Personalkosten- & Rentabilitätsanalyse (Kuwait)](projekt-2/) | Vollkosten je Position vs. Vergütung durch den Auftraggeber, inkl. Gewinn, ROI und Break-even (Praktikum Project Cost Controller) | Excel, Kostenrechnung, ROI, Break-even |
-| 3 | [Data-Driven Denim: Textanalyse von 10-K-Berichten](projekt-3/) | Tonalität und Unsicherheit in zehn Jahren 10-K-Berichten (Levi Strauss, Columbia, Oxford) vs. Zalando, verknüpft mit XBRL-Finanzdaten; Memo an den CFO | Python, Jupyter, pandas, SEC EDGAR/XBRL, Loughran-McDonald |
+| 1 | [Italienische Einwanderung & US-Counties](Analyse-italienische-Einwanderung/) | Seminararbeit: wirtschaftliche Effekte italienischer Einwanderung auf US-Counties 2009-2019 | Stata, Shift-Share-IV, Panelregression mit Fixed Effects, ACS/Census | Note 1,0 |
+| 2 | [Personalkosten- & Rentabilitätsanalyse (Kuwait)](Kostenanalyse-Kuwait/) | Vollkosten je Position vs. Vergütung durch den Auftraggeber, inkl. Gewinn, ROI und Break-even (Praktikum Project Cost Controller) | Excel, Kostenrechnung, ROI, Break-even | |
+| 3 | [Umsatzprognose mit Python: Levi Strauss & Co.](Umsatzprognose-mit-Python/) | Regressionsprognose des monatlichen Bruttoumsatzes aus Stückzahlprognosen, Out-of-Sample-Test 2018-2021, Prognose 2022 und Empfehlungen an den CFO (HBS-Fallstudie) | Python, Jupyter, pandas, NumPy, OLS, MAPE | |
 | 4 | [DCF-Bewertung Heidelberg Materials AG](dcf-heidelberg-materials/) | Unternehmensbewertung per DCF (WACC & APV) zum 31.12.2024 | Excel, CAPM, Peer-Group-Beta, Svensson-Zinskurve | Note 1,7 |
-| 5 | [Power-BI-Dashboard Heidelberg Materials](projekt-4/) | Interaktiver Finanzbericht GJ 2021-2025: GuV-Brücke, Bilanz & Vorräte, Investitionen, Sensitivitätsanalyse | Power BI (PBIP), DAX, Datenmodellierung | 
-
+| 5 | [Power-BI-Dashboard Heidelberg Materials](PowerBI-Dashboard-Heidelberg-Materials/) | Interaktiver Finanzbericht GJ 2021-2025: GuV-Brücke, Bilanz & Vorräte, Investitionen, Sensitivitätsanalyse | Power BI (PBIP), DAX, Datenmodellierung | |

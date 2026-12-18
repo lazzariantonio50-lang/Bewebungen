@@ -32,8 +32,8 @@ Die meisten Positionen sind profitabel. Einzelne Positionen (z. B. Operation Sup
 
 ##  Öffnen
 ```bash
-git clone https://github.com/lazzariantonio50-lang/Bewebungen.git
-cd Bewebungen/projekte/projekt-2
+git clone https://github.com/lazzariantonio50-lang/Bewerbungen.git
+cd Bewerbungen/projekte/Kostenanalyse-Kuwait
 # Cost_Analysis.xlsx mit Excel oder LibreOffice Calc öffnen
 ```
 
